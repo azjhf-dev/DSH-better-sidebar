@@ -1,3 +1,5 @@
+> **Fork notice:** pinned to upstream `v0.33.0` (`0f4b87c49d`). See [FORK.md](FORK.md) for the pin, vetting notes and compatibility. Everything below is upstream's README, unchanged.
+
 # dsh-better-sidebar
 
 <div align="center">
